@@ -1,0 +1,24 @@
+# Build
+/target/
+/build/
+/dist/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+/.idea/
+/.vscode/
+
+# Arquivos compilados
+*.class
