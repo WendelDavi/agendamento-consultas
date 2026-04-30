@@ -3,20 +3,30 @@ package br.com.projeto.agendamento.model;
 import java.text.ParseException;
 import java.time.LocalDateTime;
 
-public class Agendamento extends Consulta {
-    
+public class Agendamento {
+
+    private int idAgendamento;
     private Paciente paciente;
+    private Consulta consulta;
     private LocalDateTime dataHoraAgendamento;
 
-    public Agendamento (Paciente paciente, LocalDateTime dataHoraAgendamento,
-                        String especialidade, double valorConsulta) throws ParseException {
-        super(especialidade, valorConsulta);
+    public Agendamento (int idAgendamento, Paciente paciente, Consulta consulta, LocalDateTime dataHoraAgendamento) throws ParseException {
+        this.idAgendamento = idAgendamento;
         this.paciente = paciente;
+        this.consulta = consulta;
         this.dataHoraAgendamento = dataHoraAgendamento;
     }
 
+    
+    public int getIdAgendamento() {
+        return idAgendamento;
+    }
     public Paciente getPaciente() {
         return paciente;
+    }
+
+    public Consulta getConsulta() {
+        return consulta;
     }
 
     public LocalDateTime dataHoraAgendamento() {
@@ -26,7 +36,9 @@ public class Agendamento extends Consulta {
     @Override
     public String toString() {
         return "Agendamento{" +
-                "paciente= " + paciente +
+                "idAgendamento=" + idAgendamento +
+                ", paciente= " + paciente +
+                ", consulta=" + consulta +
                 ", dataHoraAgendamento=" + dataHoraAgendamento +
                 ", consulta=" + super.toString() +
                 '}';
