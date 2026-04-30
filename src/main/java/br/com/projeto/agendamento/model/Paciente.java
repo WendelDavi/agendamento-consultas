@@ -7,7 +7,6 @@ public class Paciente extends Usuario {
     private String endereco;
     private String cep;
     private int idade;
-    private String ano;
 
     public Paciente(String email, String senha) {
         super(email, senha);
@@ -76,12 +75,8 @@ public Paciente(String email) {
         this.idade = idade;
     }
 
-    public String getAno() {
-        return ano;
+    @Override
+    public String toString() {
+        return getNome() + " CPF: " + cpf;
     }
-
-    public void setAno(String ano) {
-        this.ano = ano;
-    }
-
 }
