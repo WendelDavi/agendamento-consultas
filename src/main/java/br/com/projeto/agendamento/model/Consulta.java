@@ -1,6 +1,5 @@
 package br.com.projeto.agendamento.model;
 
-import java.text.ParseException;
 
 public class Consulta {
     
@@ -11,7 +10,7 @@ public class Consulta {
     public Consulta() {
     }
 
-    public Consulta(int idConsulta, String especialidade, double valor) throws ParseException {
+    public Consulta(int idConsulta, String especialidade, double valor) {
         this.idConsulta = idConsulta;
         this.especialidade = especialidade;
         this.valor = valor;
