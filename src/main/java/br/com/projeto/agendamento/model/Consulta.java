@@ -4,11 +4,8 @@ package br.com.projeto.agendamento.model;
 public class Consulta {
     
     private int idConsulta;
-    private double valor;
     private String especialidade;
-
-    public Consulta() {
-    }
+    private double valor;
 
     public Consulta(int idConsulta, String especialidade, double valor) {
         this.idConsulta = idConsulta;

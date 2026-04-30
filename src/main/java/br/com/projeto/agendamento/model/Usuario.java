@@ -20,15 +20,6 @@ public class Usuario {
         this.senha = senha;
     }
 
-    public Usuario (String email, String senha) {
-        this.email = email;
-        this.senha = senha;
-    }
-
-    public Usuario (String email) {
-        this.email = email;
-    }
-
     // Getters and Setters
     public int getIdUsuario() {
         return idUsuario;

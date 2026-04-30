@@ -16,6 +16,12 @@ public class Agendamento {
         this.dataHoraAgendamento = dataHoraAgendamento;
     }
 
+    public Agendamento(Paciente paciente, Consulta consulta, LocalDateTime dataHoraAgendamento) {
+        this.paciente = paciente;
+        this.consulta = consulta;
+        this.dataHoraAgendamento = dataHoraAgendamento;
+    }
+
     public int getIdAgendamento() {
         return idAgendamento;
     }

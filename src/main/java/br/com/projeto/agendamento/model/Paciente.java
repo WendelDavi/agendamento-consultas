@@ -8,10 +8,6 @@ public class Paciente extends Usuario {
     private String cep;
     private int idade;
 
-    public Paciente(String email, String senha) {
-        super(email, senha);
-    }
-
     public Paciente(int idUsuario, String nome, String cpf, String telefone, String cep, String endereco, int idade, String email, String senha) {
         super(idUsuario, nome, email, senha);
         this.cpf = cpf;
@@ -28,10 +24,6 @@ public class Paciente extends Usuario {
         this.endereco = endereco;
         this.cep = cep;
         this.idade = idade;
-    }
-
-    public Paciente(String email) {
-        super(email);
     }
 
     // Getters and Setters

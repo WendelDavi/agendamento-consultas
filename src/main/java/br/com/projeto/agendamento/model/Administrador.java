@@ -5,11 +5,7 @@ public class Administrador extends Usuario {
         super(idUsuario, nome, email, senha);
     }
 
-    public Administrador(String email) {
-        super(email);
-    }
-
-    public Administrador(String email, String senha) {
-        super(email, senha);
+    public Administrador(String nome, String email, String senha) {
+        super(nome, email, senha);
     }
 }
