@@ -21,7 +21,7 @@ public class Paciente extends Usuario {
         this.idade = idade;
     }
 
-        public Paciente(String nome, String cpf, String telefone, String cep, String endereco, int idade, String email, String senha) {
+    public Paciente(String nome, String cpf, String telefone, String cep, String endereco, int idade, String email, String senha) {
         super(nome, email, senha);
         this.cpf = cpf;
         this.telefone = telefone;
@@ -30,7 +30,7 @@ public class Paciente extends Usuario {
         this.idade = idade;
     }
 
-public Paciente(String email) {
+    public Paciente(String email) {
         super(email);
     }
 
